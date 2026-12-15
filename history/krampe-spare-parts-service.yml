@@ -1,7 +1,7 @@
 url: https://krampe.ricambio.net
-status: up
-code: 302
-responseTime: 827
-lastUpdated: 2026-12-14T10:29:42.485Z
+status: down
+code: 503
+responseTime: 127
+lastUpdated: 2026-12-15T08:23:08.270Z
 startTime: 2025-12-15T12:28:29.540Z
 generator: Upptime <https://github.com/upptime/upptime>
